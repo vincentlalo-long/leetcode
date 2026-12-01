@@ -8,9 +8,9 @@
 | Topics | [Math](../README.md#tag-math), [Dynamic Programming](../README.md#tag-dynamic-programming), [Combinatorics](../README.md#tag-combinatorics) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 16m 56s |
+| Time Spent | 17m 51s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-01T14:05:22.139Z |
+| Synced | 2026-12-01T14:06:17.459Z |
 
 ---
 
@@ -66,3 +66,10 @@
 
 - **Time**: `O(MN)`
 - **Space**: `O(MN)`
+
+### DP
+
+[`unique-paths-dp.cpp`](./unique-paths-dp.cpp)
+
+- **Time**: `O(MN)`
+- **Space**: `O(N)`
