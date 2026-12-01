@@ -1,0 +1,67 @@
+# [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii)
+
+> ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square)
+
+| Property | Value |
+|---|---|
+| Difficulty | Medium |
+| Topics | [Math](../README.md#tag-math), [Binary Search](../README.md#tag-binary-search), [Combinatorics](../README.md#tag-combinatorics), [Number Theory](../README.md#tag-number-theory), [Least Common Multiple](../README.md#tag-least-common-multiple), [Euclidean Algorithm](../README.md#tag-euclidean-algorithm), [Greatest Common Divisor](../README.md#tag-greatest-common-divisor), [Inclusion-Exclusion Principle](../README.md#tag-inclusion-exclusion-principle) |
+| Language | C++ |
+| Status | Accepted |
+| Time Spent | 24m 57s |
+| Attempts | 1st try (Clean AC) |
+| Synced | 2026-12-01T06:57:33.136Z |
+
+---
+
+## Problem
+
+<p>An <strong>ugly number</strong> is a positive integer that is divisible by <code>a</code>, <code>b</code>, or <code>c</code>.</p>
+
+<p>Given four integers <code>n</code>, <code>a</code>, <code>b</code>, and <code>c</code>, return the <code>n<sup>th</sup></code> <strong>ugly number</strong>.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<pre>
+<strong>Input:</strong> n = 3, a = 2, b = 3, c = 5
+<strong>Output:</strong> 4
+<strong>Explanation:</strong> The ugly numbers are 2, 3, 4, 5, 6, 8, 9, 10... The 3<sup>rd</sup> is 4.
+</pre>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<pre>
+<strong>Input:</strong> n = 4, a = 2, b = 3, c = 4
+<strong>Output:</strong> 6
+<strong>Explanation:</strong> The ugly numbers are 2, 3, 4, 6, 8, 9, 10, 12... The 4<sup>th</sup> is 6.
+</pre>
+
+<p><strong class="example">Example 3:</strong></p>
+
+<pre>
+<strong>Input:</strong> n = 5, a = 2, b = 11, c = 13
+<strong>Output:</strong> 10
+<strong>Explanation:</strong> The ugly numbers are 2, 4, 6, 8, 10, 11, 12, 13... The 5<sup>th</sup> is 10.
+</pre>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= n, a, b, c &lt;= 10<sup>9</sup></code></li>
+	<li><code>1 &lt;= a * b * c &lt;= 10<sup>18</sup></code></li>
+	<li>It is guaranteed that the result will be in range <code>[1, 2 * 10<sup>9</sup>]</code>.</li>
+</ul>
+
+
+---
+
+## Solutions
+
+### Binary Search
+
+[`ugly-number-iii-binary-search.cpp`](./ugly-number-iii-binary-search.cpp)
+
+- **Time**: `O(log max)`
+- **Space**: `O(1)`
