@@ -6,11 +6,11 @@
 |---|---|
 | Difficulty | Medium |
 | Topics | [Math](../README.md#tag-math), [Dynamic Programming](../README.md#tag-dynamic-programming), [Combinatorics](../README.md#tag-combinatorics) |
-| Language | C++ |
+| Language | C++, Rust |
 | Status | Accepted |
-| Time Spent | 17m 51s |
+| Time Spent | 10m 38s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-01T14:06:17.459Z |
+| Synced | 2026-12-03T04:11:28.438Z |
 
 ---
 
@@ -72,4 +72,11 @@
 [`unique-paths-dp.cpp`](./unique-paths-dp.cpp)
 
 - **Time**: `O(MN)`
+- **Space**: `O(N)`
+
+### Rust DP
+
+[`unique-paths-rust-dp.rs`](./unique-paths-rust-dp.rs)
+
+- **Time**: `O(NM)`
 - **Space**: `O(N)`
