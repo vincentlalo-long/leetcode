@@ -66,6 +66,7 @@
 | 3857 | [Minimum Cost to Split into Ones](./3857-minimum-cost-to-split-into-ones/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3870 | [Count Commas in Range](./3870-count-commas-in-range/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3882 | [Minimum XOR Path in a Grid](./3882-minimum-xor-path-in-a-grid/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
+| 3884 | [First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3934 | [Smallest Unique Subarray](./3934-smallest-unique-subarray/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 3942 | [Minimum Operations to Sort a Permutation](./3942-minimum-operations-to-sort-a-permutation/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3946 | [Maximum Number of Items From Sale I](./3946-maximum-number-of-items-from-sale-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -508,7 +509,7 @@
 
 <a id="tag-string"></a>
 
-### String (10)
+### String (11)
 
 | Problem | Difficulty |
 |---|---|
@@ -522,6 +523,7 @@
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2409. Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2914. Minimum Number of Changes to Make Binary String Beautiful](./2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 
 <a id="tag-suffix-array"></a>
 
@@ -542,7 +544,7 @@
 
 <a id="tag-two-pointers"></a>
 
-### Two Pointers (8)
+### Two Pointers (9)
 
 | Problem | Difficulty |
 |---|---|
@@ -554,6 +556,7 @@
 | [1385. Find the Distance Value Between Two Arrays](./1385-find-the-distance-value-between-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1768. Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2824. Count Pairs Whose Sum is Less than Target](./2824-count-pairs-whose-sum-is-less-than-target/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 
 <a id="tag-union-find"></a>
 
