@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Dynamic Programming](../README.md#tag-dynamic-programming) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 12m 18s |
+| Time Spent | 2m 37s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-06T09:48:21.626Z |
+| Synced | 2026-12-06T09:51:32.113Z |
 
 ---
 
@@ -58,3 +58,10 @@ Total amount you can rob = 2 + 9 + 1 = 12.
 
 - **Time**: `O(N)`
 - **Space**: `O(N)`
+
+### DP - Less Space
+
+[`house-robber-dp-less-space.cpp`](./house-robber-dp-less-space.cpp)
+
+- **Time**: `O(N)`
+- **Space**: `O(1)`
