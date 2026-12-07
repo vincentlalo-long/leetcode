@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Dynamic Programming](../README.md#tag-dynamic-programming) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 12m 05s |
+| Time Spent | 12m 50s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-07T14:47:58.709Z |
+| Synced | 2026-12-07T14:48:43.661Z |
 
 ---
 
@@ -58,4 +58,11 @@
 [`pascals-triangle-ii.cpp`](./pascals-triangle-ii.cpp)
 
 - **Time**: `O(N^2)`
+- **Space**: `O(N)`
+
+### Math
+
+[`pascals-triangle-ii-math.cpp`](./pascals-triangle-ii-math.cpp)
+
+- **Time**: `O(N)`
 - **Space**: `O(N)`
