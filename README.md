@@ -55,6 +55,7 @@
 | 2124 | [Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2243 | [Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2256 | [Minimum Average Difference](./2256-minimum-average-difference/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
+| 2390 | [Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2409 | [Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2567 | [Minimum Score by Changing Two Elements](./2567-minimum-score-by-changing-two-elements/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2574 | [Left and Right Sum Differences](./2574-left-and-right-sum-differences/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -492,11 +493,12 @@
 
 <a id="tag-simulation"></a>
 
-### Simulation (3)
+### Simulation (4)
 
 | Problem | Difficulty |
 |---|---|
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3360. Stone Removal Game](./3360-stone-removal-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
@@ -526,15 +528,16 @@
 
 <a id="tag-stack"></a>
 
-### Stack (1)
+### Stack (2)
 
 | Problem | Difficulty |
 |---|---|
+| [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-string"></a>
 
-### String (14)
+### String (15)
 
 | Problem | Difficulty |
 |---|---|
@@ -548,6 +551,7 @@
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2124. Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2409. Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2914. Minimum Number of Changes to Make Binary String Beautiful](./2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
