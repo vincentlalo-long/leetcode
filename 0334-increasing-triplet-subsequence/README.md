@@ -7,12 +7,10 @@
 | Difficulty | Medium |
 | Topics | [Array](../README.md#tag-array), [Greedy](../README.md#tag-greedy), [Longest Increasing Subsequence](../README.md#tag-longest-increasing-subsequence) |
 | Language | C++ |
-| Time Complexity | `O(N)` |
-| Space Complexity | `O(1)` |
 | Status | Accepted |
-| Time Spent | 21m 29s |
+| Time Spent | 25m 52s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-09T03:51:35.191Z |
+| Synced | 2026-12-09T03:55:57.860Z |
 
 ---
 
@@ -60,10 +58,18 @@
 
 ---
 
-## Solution
+## Solutions
+
+### Default
 
 [`increasing-triplet-subsequence.cpp`](./increasing-triplet-subsequence.cpp)
 
-## Notes
+- **Time**: `O(N)`
+- **Space**: `O(1)`
 
-_Add your notes here._
+### Binary Search
+
+[`increasing-triplet-subsequence-binary-search.cpp`](./increasing-triplet-subsequence-binary-search.cpp)
+
+- **Time**: `O(N log N)`
+- **Space**: `O(N)`
