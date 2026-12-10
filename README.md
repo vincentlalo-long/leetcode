@@ -60,6 +60,7 @@
 | 2124 | [Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2243 | [Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2256 | [Minimum Average Difference](./2256-minimum-average-difference/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
+| 2295 | [Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2301 | [Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 2390 | [Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2409 | [Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -91,7 +92,7 @@
 
 <a id="tag-array"></a>
 
-### Array (40)
+### Array (41)
 
 | Problem | Difficulty |
 |---|---|
@@ -121,6 +122,7 @@
 | [1991. Find the Middle Index in Array](./1991-find-the-middle-index-in-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2089. Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2256. Minimum Average Difference](./2256-minimum-average-difference/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2301. Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2567. Minimum Score by Changing Two Elements](./2567-minimum-score-by-changing-two-elements/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2574. Left and Right Sum Differences](./2574-left-and-right-sum-differences/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
@@ -336,7 +338,7 @@
 
 <a id="tag-hash-table"></a>
 
-### Hash Table (6)
+### Hash Table (7)
 
 | Problem | Difficulty |
 |---|---|
@@ -344,6 +346,7 @@
 | [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [349. Intersection of Two Arrays](./0349-intersection-of-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2301. Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3934. Smallest Unique Subarray](./3934-smallest-unique-subarray/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
@@ -515,11 +518,12 @@
 
 <a id="tag-simulation"></a>
 
-### Simulation (4)
+### Simulation (5)
 
 | Problem | Difficulty |
 |---|---|
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3360. Stone Removal Game](./3360-stone-removal-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
