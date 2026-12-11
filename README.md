@@ -86,6 +86,7 @@
 | 3946 | [Maximum Number of Items From Sale I](./3946-maximum-number-of-items-from-sale-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3947 | [Maximum Number of Items From Sale II](./3947-maximum-number-of-items-from-sale-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3963 | [Create Grid With Exactly One Path](./3963-create-grid-with-exactly-one-path/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 3983 | [Subsequence After One Replacement](./3983-subsequence-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3988 | [Create Grid With Exactly K Paths I](./3988-create-grid-with-exactly-k-paths-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 
 ## Browse by Tag
@@ -564,7 +565,7 @@
 
 <a id="tag-string"></a>
 
-### String (20)
+### String (21)
 
 | Problem | Difficulty |
 |---|---|
@@ -588,6 +589,7 @@
 | [2914. Minimum Number of Changes to Make Binary String Beautiful](./2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3983. Subsequence After One Replacement](./3983-subsequence-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-string-matching"></a>
 
@@ -616,7 +618,7 @@
 
 <a id="tag-two-pointers"></a>
 
-### Two Pointers (11)
+### Two Pointers (12)
 
 | Problem | Difficulty |
 |---|---|
@@ -631,6 +633,7 @@
 | [1768. Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2824. Count Pairs Whose Sum is Less than Target](./2824-count-pairs-whose-sum-is-less-than-target/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3983. Subsequence After One Replacement](./3983-subsequence-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-union-find"></a>
 
