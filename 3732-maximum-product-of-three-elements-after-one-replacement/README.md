@@ -7,12 +7,10 @@
 | Difficulty | Medium |
 | Topics | [Array](../README.md#tag-array), [Math](../README.md#tag-math), [Greedy](../README.md#tag-greedy), [Sorting](../README.md#tag-sorting) |
 | Language | C++ |
-| Time Complexity | `O(N log N)` |
-| Space Complexity | `O(1)` |
 | Status | Accepted |
-| Time Spent | 9m 47s |
+| Time Spent | 14m 39s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-12T02:41:54.412Z |
+| Synced | 2026-12-12T02:46:46.552Z |
 
 ---
 
@@ -79,10 +77,18 @@ The maximum product is 1200000.</div>
 
 ---
 
-## Solution
+## Solutions
+
+### Default
 
 [`maximum-product-of-three-elements-after-one-replacement.cpp`](./maximum-product-of-three-elements-after-one-replacement.cpp)
 
-## Notes
+- **Time**: `O(N log N)`
+- **Space**: `O(1)`
 
-_Add your notes here._
+### No sort
+
+[`maximum-product-of-three-elements-after-one-replacement-no-sort.cpp`](./maximum-product-of-three-elements-after-one-replacement-no-sort.cpp)
+
+- **Time**: `O(N)`
+- **Space**: `O(1)`
