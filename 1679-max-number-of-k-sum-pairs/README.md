@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Hash Table](../README.md#tag-hash-table), [Two Pointers](../README.md#tag-two-pointers), [Sorting](../README.md#tag-sorting) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 24m 08s |
+| Time Spent | 34m 39s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-12T03:13:34.598Z |
+| Synced | 2026-12-12T03:24:04.965Z |
 
 ---
 
@@ -62,3 +62,10 @@ There are no more pairs that sum up to 6, hence a total of 1 operation.</pre>
 
 - **Time**: `O(N)`
 - **Space**: `O(N)`
+
+### Two Pointer
+
+[`max-number-of-k-sum-pairs-two-pointer.cpp`](./max-number-of-k-sum-pairs-two-pointer.cpp)
+
+- **Time**: `O(N log N)`
+- **Space**: `O(1)`
