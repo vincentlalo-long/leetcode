@@ -78,6 +78,7 @@
 | 3360 | [Stone Removal Game](./3360-stone-removal-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3364 | [Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3411 | [Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 3500 | [Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 3561 | [Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3693 | [Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -101,7 +102,7 @@
 
 <a id="tag-array"></a>
 
-### Array (47)
+### Array (48)
 
 | Problem | Difficulty |
 |---|---|
@@ -142,6 +143,7 @@
 | [3105. Longest Strictly Increasing or Strictly Decreasing Subarray](./3105-longest-strictly-increasing-or-strictly-decreasing-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3364. Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3411. Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3693. Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3732. Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -276,7 +278,7 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (20)
+### Dynamic Programming (21)
 
 | Problem | Difficulty |
 |---|---|
@@ -294,6 +296,7 @@
 | [1025. Divisor Game](./1025-divisor-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2088. Count Fertile Pyramids in a Land](./2088-count-fertile-pyramids-in-a-land/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+| [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3693. Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3751. Total Waviness of Numbers in Range I](./3751-total-waviness-of-numbers-in-range-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -419,6 +422,14 @@
 |---|---|
 | [1201. Ugly Number III](./1201-ugly-number-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
+<a id="tag-li-chao-tree"></a>
+
+### Li Chao Tree (1)
+
+| Problem | Difficulty |
+|---|---|
+| [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+
 <a id="tag-linked-list"></a>
 
 ### Linked List (1)
@@ -513,7 +524,7 @@
 
 <a id="tag-prefix-sum"></a>
 
-### Prefix Sum (9)
+### Prefix Sum (10)
 
 | Problem | Difficulty |
 |---|---|
@@ -526,6 +537,7 @@
 | [2256. Minimum Average Difference](./2256-minimum-average-difference/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2574. Left and Right Sum Differences](./2574-left-and-right-sum-differences/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3364. Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-recursion"></a>
 
