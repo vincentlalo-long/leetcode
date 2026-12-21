@@ -61,6 +61,7 @@
 | 1863 | [Sum of All Subset XOR Totals](./1863-sum-of-all-subset-xor-totals/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1961 | [Check If String Is a Prefix of Array](./1961-check-if-string-is-a-prefix-of-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1991 | [Find the Middle Index in Array](./1991-find-the-middle-index-in-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 2060 | [Check if an Original String Exists Given Two Encoded Strings](./2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2088 | [Count Fertile Pyramids in a Land](./2088-count-fertile-pyramids-in-a-land/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 2089 | [Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -285,7 +286,7 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (21)
+### Dynamic Programming (22)
 
 | Problem | Difficulty |
 |---|---|
@@ -301,6 +302,7 @@
 | [746. Min Cost Climbing Stairs](./0746-min-cost-climbing-stairs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [894. All Possible Full Binary Trees](./0894-all-possible-full-binary-trees/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1025. Divisor Game](./1025-divisor-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2060. Check if an Original String Exists Given Two Encoded Strings](./2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2088. Count Fertile Pyramids in a Land](./2088-count-fertile-pyramids-in-a-land/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
@@ -627,7 +629,7 @@
 
 <a id="tag-string"></a>
 
-### String (23)
+### String (24)
 
 | Problem | Difficulty |
 |---|---|
@@ -644,6 +646,7 @@
 | [1768. Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1844. Replace All Digits with Characters](./1844-replace-all-digits-with-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1961. Check If String Is a Prefix of Array](./1961-check-if-string-is-a-prefix-of-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2060. Check if an Original String Exists Given Two Encoded Strings](./2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2124. Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
