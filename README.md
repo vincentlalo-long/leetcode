@@ -83,6 +83,7 @@
 | 3364 | [Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3411 | [Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3561 | [Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3693 | [Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3732 | [Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -251,6 +252,14 @@
 | [1863. Sum of All Subset XOR Totals](./1863-sum-of-all-subset-xor-totals/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3988. Create Grid With Exactly K Paths I](./3988-create-grid-with-exactly-k-paths-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
+<a id="tag-counting"></a>
+
+### Counting (1)
+
+| Problem | Difficulty |
+|---|---|
+| [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+
 <a id="tag-data-stream"></a>
 
 ### Data Stream (1)
@@ -353,7 +362,7 @@
 
 <a id="tag-greedy"></a>
 
-### Greedy (9)
+### Greedy (10)
 
 | Problem | Difficulty |
 |---|---|
@@ -362,6 +371,7 @@
 | [605. Can Place Flowers](./0605-can-place-flowers/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2567. Minimum Score by Changing Two Elements](./2567-minimum-score-by-changing-two-elements/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3732. Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3789. Minimum Cost to Acquire Required Items](./3789-minimum-cost-to-acquire-required-items/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3946. Maximum Number of Items From Sale I](./3946-maximum-number-of-items-from-sale-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -377,7 +387,7 @@
 
 <a id="tag-hash-table"></a>
 
-### Hash Table (8)
+### Hash Table (9)
 
 | Problem | Difficulty |
 |---|---|
@@ -388,6 +398,7 @@
 | [1679. Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2301. Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+| [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3934. Smallest Unique Subarray](./3934-smallest-unique-subarray/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-heap-priority-queue"></a>
@@ -602,7 +613,7 @@
 
 <a id="tag-sorting"></a>
 
-### Sorting (9)
+### Sorting (10)
 
 | Problem | Difficulty |
 |---|---|
@@ -613,6 +624,7 @@
 | [2089. Find Target Indices After Sorting Array](./2089-find-target-indices-after-sorting-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2567. Minimum Score by Changing Two Elements](./2567-minimum-score-by-changing-two-elements/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2824. Count Pairs Whose Sum is Less than Target](./2824-count-pairs-whose-sum-is-less-than-target/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3732. Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3947. Maximum Number of Items From Sale II](./3947-maximum-number-of-items-from-sale-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
@@ -629,7 +641,7 @@
 
 <a id="tag-string"></a>
 
-### String (24)
+### String (25)
 
 | Problem | Difficulty |
 |---|---|
@@ -654,6 +666,7 @@
 | [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2409. Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2914. Minimum Number of Changes to Make Binary String Beautiful](./2914-minimum-number-of-changes-to-make-binary-string-beautiful/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3561. Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3884. First Matching Character From Both Ends](./3884-first-matching-character-from-both-ends/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3983. Subsequence After One Replacement](./3983-subsequence-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
