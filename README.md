@@ -69,6 +69,7 @@
 | 2124 | [Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2243 | [Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 2256 | [Minimum Average Difference](./2256-minimum-average-difference/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
+| 2262 | [Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 2295 | [Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 2301 | [Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 2390 | [Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -295,7 +296,7 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (22)
+### Dynamic Programming (23)
 
 | Problem | Difficulty |
 |---|---|
@@ -314,6 +315,7 @@
 | [2060. Check if an Original String Exists Given Two Encoded Strings](./2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2088. Count Fertile Pyramids in a Land](./2088-count-fertile-pyramids-in-a-land/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+| [2262. Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3693. Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -387,7 +389,7 @@
 
 <a id="tag-hash-table"></a>
 
-### Hash Table (9)
+### Hash Table (10)
 
 | Problem | Difficulty |
 |---|---|
@@ -396,6 +398,7 @@
 | [349. Intersection of Two Arrays](./0349-intersection-of-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1679. Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [2262. Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2301. Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3545. Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
@@ -641,7 +644,7 @@
 
 <a id="tag-string"></a>
 
-### String (25)
+### String (26)
 
 | Problem | Difficulty |
 |---|---|
@@ -662,6 +665,7 @@
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2124. Check if All A's Appears Before All B's](./2124-check-if-all-as-appears-before-all-bs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2243. Calculate Digit Sum of a String](./2243-calculate-digit-sum-of-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [2262. Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2301. Match Substring After Replacement](./2301-match-substring-after-replacement/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2390. Removing Stars From a String](./2390-removing-stars-from-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2409. Count Days Spent Together](./2409-count-days-spent-together/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
