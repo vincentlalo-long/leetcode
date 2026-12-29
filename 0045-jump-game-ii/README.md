@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Dynamic Programming](../README.md#tag-dynamic-programming), [Greedy](../README.md#tag-greedy) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 4m 51s |
+| Time Spent | 17m 54s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-29T03:46:10.307Z |
+| Synced | 2026-12-29T03:59:12.958Z |
 
 ---
 
@@ -63,3 +63,10 @@
 
 - **Time**: `O(N^2)`
 - **Space**: `O(N)`
+
+### Greedy
+
+[`jump-game-ii-greedy.cpp`](./jump-game-ii-greedy.cpp)
+
+- **Time**: `O(N)`
+- **Space**: `O(1)`
