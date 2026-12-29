@@ -54,6 +54,7 @@
 | 1071 | [Greatest Common Divisor of Strings](./1071-greatest-common-divisor-of-strings/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1201 | [Ugly Number III](./1201-ugly-number-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1202 | [Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
+| 1306 | [Jump Game III](./1306-jump-game-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](./1351-count-negative-numbers-in-a-sorted-matrix/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1352 | [Product of the Last K Numbers](./1352-product-of-the-last-k-numbers/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1385 | [Find the Distance Value Between Two Arrays](./1385-find-the-distance-value-between-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -116,7 +117,7 @@
 
 <a id="tag-array"></a>
 
-### Array (56)
+### Array (57)
 
 | Problem | Difficulty |
 |---|---|
@@ -141,6 +142,7 @@
 | [746. Min Cost Climbing Stairs](./0746-min-cost-climbing-stairs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1004. Max Consecutive Ones III](./1004-max-consecutive-ones-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [1306. Jump Game III](./1306-jump-game-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1351. Count Negative Numbers in a Sorted Matrix](./1351-count-negative-numbers-in-a-sorted-matrix/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1352. Product of the Last K Numbers](./1352-product-of-the-last-k-numbers/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1385. Find the Distance Value Between Two Arrays](./1385-find-the-distance-value-between-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
@@ -259,13 +261,14 @@
 
 <a id="tag-breadth-first-search"></a>
 
-### Breadth-First Search (3)
+### Breadth-First Search (4)
 
 | Problem | Difficulty |
 |---|---|
 | [100. Same Tree](./0100-same-tree/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [672. Bulb Switcher II](./0672-bulb-switcher-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [1306. Jump Game III](./1306-jump-game-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-combinatorics"></a>
 
@@ -304,13 +307,14 @@
 
 <a id="tag-depth-first-search"></a>
 
-### Depth-First Search (3)
+### Depth-First Search (4)
 
 | Problem | Difficulty |
 |---|---|
 | [100. Same Tree](./0100-same-tree/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [672. Bulb Switcher II](./0672-bulb-switcher-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [1306. Jump Game III](./1306-jump-game-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-design"></a>
 
