@@ -86,6 +86,7 @@
 | 3364 | [Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3411 | [Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
+| 3530 | [Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) | C++ |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](./3545-minimum-deletions-for-at-most-k-distinct-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 3561 | [Resulting String After Adjacent Removals](./3561-resulting-string-after-adjacent-removals/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 3693 | [Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -113,7 +114,7 @@
 
 <a id="tag-array"></a>
 
-### Array (53)
+### Array (54)
 
 | Problem | Difficulty |
 |---|---|
@@ -158,6 +159,7 @@
 | [3364. Minimum Positive Sum Subarray](./3364-minimum-positive-sum-subarray/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3411. Maximum Subarray With Equal Products](./3411-maximum-subarray-with-equal-products/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3693. Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3732. Maximum Product of Three Elements After One Replacement](./3732-maximum-product-of-three-elements-after-one-replacement/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -216,13 +218,22 @@
 
 <a id="tag-bit-manipulation"></a>
 
-### Bit Manipulation (3)
+### Bit Manipulation (4)
 
 | Problem | Difficulty |
 |---|---|
 | [672. Bulb Switcher II](./0672-bulb-switcher-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1863. Sum of All Subset XOR Totals](./1863-sum-of-all-subset-xor-totals/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3882. Minimum XOR Path in a Grid](./3882-minimum-xor-path-in-a-grid/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+
+<a id="tag-bitmask"></a>
+
+### Bitmask (1)
+
+| Problem | Difficulty |
+|---|---|
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-bracket-sequences"></a>
 
@@ -307,7 +318,7 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (23)
+### Dynamic Programming (24)
 
 | Problem | Difficulty |
 |---|---|
@@ -328,6 +339,7 @@
 | [2088. Count Fertile Pyramids in a Land](./2088-count-fertile-pyramids-in-a-land/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2262. Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3500. Minimum Cost to Divide Array Into Subarrays](./3500-minimum-cost-to-divide-array-into-subarrays/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [3693. Climbing Stairs II](./3693-climbing-stairs-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](./3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [3751. Total Waviness of Numbers in Range I](./3751-total-waviness-of-numbers-in-range-i/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -363,6 +375,14 @@
 |---|---|
 | [486. Predict the Winner](./0486-predict-the-winner/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1025. Divisor Game](./1025-divisor-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+
+<a id="tag-graph-theory"></a>
+
+### Graph Theory (1)
+
+| Problem | Difficulty |
+|---|---|
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-greatest-common-divisor"></a>
 
@@ -710,6 +730,14 @@
 | Problem | Difficulty |
 |---|---|
 | [3934. Smallest Unique Subarray](./3934-smallest-unique-subarray/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
+
+<a id="tag-topological-sort"></a>
+
+### Topological Sort (1)
+
+| Problem | Difficulty |
+|---|---|
+| [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-tree"></a>
 
