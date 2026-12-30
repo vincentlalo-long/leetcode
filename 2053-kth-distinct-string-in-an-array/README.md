@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Hash Table](../README.md#tag-hash-table), [String](../README.md#tag-string), [Counting](../README.md#tag-counting) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 14m 13s |
+| Time Spent | 16m 27s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-30T03:09:41.636Z |
+| Synced | 2026-12-30T03:11:55.602Z |
 
 ---
 
@@ -72,4 +72,11 @@ The only distinct string is &quot;b&quot;. Since there are fewer than 3 distinct
 [`kth-distinct-string-in-an-array-hashmap.cpp`](./kth-distinct-string-in-an-array-hashmap.cpp)
 
 - **Time**: `O(L*N^2)`
+- **Space**: `O(L*N)`
+
+### HashMap - LessTime
+
+[`kth-distinct-string-in-an-array-hashmap-lesstime.cpp`](./kth-distinct-string-in-an-array-hashmap-lesstime.cpp)
+
+- **Time**: `O(L*N)`
 - **Space**: `O(L*N)`
