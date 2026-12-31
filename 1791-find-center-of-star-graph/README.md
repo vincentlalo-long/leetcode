@@ -8,9 +8,9 @@
 | Topics | [Graph Theory](../README.md#tag-graph-theory) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 7m 14s |
+| Time Spent | 12m 11s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-31T02:35:04.749Z |
+| Synced | 2026-12-31T02:40:01.943Z |
 
 ---
 
@@ -59,3 +59,10 @@
 
 - **Time**: `O(N)`
 - **Space**: `O(N)`
+
+### Default
+
+[`find-center-of-star-graph.cpp`](./find-center-of-star-graph.cpp)
+
+- **Time**: `O(1)`
+- **Space**: `O(1)`
