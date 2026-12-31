@@ -62,6 +62,7 @@
 | 1679 | [Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1768 | [Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1844 | [Replace All Digits with Characters](./1844-replace-all-digits-with-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1863 | [Sum of All Subset XOR Totals](./1863-sum-of-all-subset-xor-totals/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1961 | [Check If String Is a Prefix of Array](./1961-check-if-string-is-a-prefix-of-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -391,10 +392,11 @@
 
 <a id="tag-graph-theory"></a>
 
-### Graph Theory (1)
+### Graph Theory (2)
 
 | Problem | Difficulty |
 |---|---|
+| [1791. Find Center of Star Graph](./1791-find-center-of-star-graph/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [3530. Maximum Profit from Valid Topological Order in DAG](./3530-maximum-profit-from-valid-topological-order-in-dag/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 
 <a id="tag-greatest-common-divisor"></a>
