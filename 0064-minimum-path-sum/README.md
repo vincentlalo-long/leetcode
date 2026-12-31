@@ -8,9 +8,9 @@
 | Topics | [Array](../README.md#tag-array), [Dynamic Programming](../README.md#tag-dynamic-programming), [Matrix](../README.md#tag-matrix) |
 | Language | C++ |
 | Status | Accepted |
-| Time Spent | 22m 53s |
+| Time Spent | 26m 12s |
 | Attempts | 1st try (Clean AC) |
-| Synced | 2026-12-31T03:04:26.118Z |
+| Synced | 2026-12-31T03:07:45.308Z |
 
 ---
 
@@ -57,3 +57,10 @@
 
 - **Time**: `O(N*M)`
 - **Space**: `O(max(M,N))`
+
+### DP - 1D
+
+[`minimum-path-sum-dp-1d.cpp`](./minimum-path-sum-dp-1d.cpp)
+
+- **Time**: `O(N*M)`
+- **Space**: `O(M)`
