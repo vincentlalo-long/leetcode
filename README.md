@@ -7,6 +7,7 @@
 
 | # | Problem | Difficulty | Language |
 |---:|---|---|---|
+| 5 | [Longest Palindromic Substring](./0005-longest-palindromic-substring/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 9 | [Palindrome Number](./0009-palindrome-number/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 11 | [Container With Most Water](./0011-container-with-most-water/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 13 | [Roman to Integer](./0013-roman-to-integer/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | Rust |
@@ -335,10 +336,11 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (29)
+### Dynamic Programming (30)
 
 | Problem | Difficulty |
 |---|---|
+| [5. Longest Palindromic Substring](./0005-longest-palindromic-substring/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [22. Generate Parentheses](./0022-generate-parentheses/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [45. Jump Game II](./0045-jump-game-ii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [55. Jump Game](./0055-jump-game/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -527,6 +529,14 @@
 |---|---|
 | [334. Increasing Triplet Subsequence](./0334-increasing-triplet-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
+<a id="tag-manacher"></a>
+
+### Manacher (1)
+
+| Problem | Difficulty |
+|---|---|
+| [5. Longest Palindromic Substring](./0005-longest-palindromic-substring/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+
 <a id="tag-math"></a>
 
 ### Math (26)
@@ -711,10 +721,11 @@
 
 <a id="tag-string"></a>
 
-### String (29)
+### String (30)
 
 | Problem | Difficulty |
 |---|---|
+| [5. Longest Palindromic Substring](./0005-longest-palindromic-substring/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [13. Roman to Integer](./0013-roman-to-integer/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [17. Letter Combinations of a Phone Number](./0017-letter-combinations-of-a-phone-number/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [20. Valid Parentheses](./0020-valid-parentheses/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
@@ -780,10 +791,11 @@
 
 <a id="tag-two-pointers"></a>
 
-### Two Pointers (14)
+### Two Pointers (15)
 
 | Problem | Difficulty |
 |---|---|
+| [5. Longest Palindromic Substring](./0005-longest-palindromic-substring/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [11. Container With Most Water](./0011-container-with-most-water/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [151. Reverse Words in a String](./0151-reverse-words-in-a-string/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [283. Move Zeroes](./0283-move-zeroes/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
