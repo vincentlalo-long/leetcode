@@ -55,6 +55,7 @@
 | 1004 | [Max Consecutive Ones III](./1004-max-consecutive-ones-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1025 | [Divisor Game](./1025-divisor-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1071 | [Greatest Common Divisor of Strings](./1071-greatest-common-divisor-of-strings/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 1143 | [Longest Common Subsequence](./1143-longest-common-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1201 | [Ugly Number III](./1201-ugly-number-iii/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1202 | [Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
 | 1277 | [Count Square Submatrices with All Ones](./1277-count-square-submatrices-with-all-ones/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) | C++ |
@@ -336,7 +337,7 @@
 
 <a id="tag-dynamic-programming"></a>
 
-### Dynamic Programming (30)
+### Dynamic Programming (31)
 
 | Problem | Difficulty |
 |---|---|
@@ -357,6 +358,7 @@
 | [746. Min Cost Climbing Stairs](./0746-min-cost-climbing-stairs/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [894. All Possible Full Binary Trees](./0894-all-possible-full-binary-trees/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1025. Divisor Game](./1025-divisor-game/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [1143. Longest Common Subsequence](./1143-longest-common-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1277. Count Square Submatrices with All Ones](./1277-count-square-submatrices-with-all-ones/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [2060. Check if an Original String Exists Given Two Encoded Strings](./2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](./2086-minimum-number-of-food-buckets-to-feed-the-hamsters/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -520,6 +522,14 @@
 | Problem | Difficulty |
 |---|---|
 | [206. Reverse Linked List](./0206-reverse-linked-list/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+
+<a id="tag-longest-common-subsequence"></a>
+
+### Longest Common Subsequence (1)
+
+| Problem | Difficulty |
+|---|---|
+| [1143. Longest Common Subsequence](./1143-longest-common-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 
 <a id="tag-longest-increasing-subsequence"></a>
 
@@ -721,7 +731,7 @@
 
 <a id="tag-string"></a>
 
-### String (30)
+### String (31)
 
 | Problem | Difficulty |
 |---|---|
@@ -736,6 +746,7 @@
 | [443. String Compression](./0443-string-compression/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [516. Longest Palindromic Subsequence](./0516-longest-palindromic-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1071. Greatest Common Divisor of Strings](./1071-greatest-common-divisor-of-strings/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [1143. Longest Common Subsequence](./1143-longest-common-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1768. Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1844. Replace All Digits with Characters](./1844-replace-all-digits-with-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
