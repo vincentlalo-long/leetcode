@@ -68,6 +68,7 @@
 | 1732 | [Find the Highest Altitude](./1732-find-the-highest-altitude/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1768 | [Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1791 | [Find Center of Star Graph](./1791-find-center-of-star-graph/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
+| 1796 | [Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1844 | [Replace All Digits with Characters](./1844-replace-all-digits-with-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1863 | [Sum of All Subset XOR Totals](./1863-sum-of-all-subset-xor-totals/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
 | 1961 | [Check If String Is a Prefix of Array](./1961-check-if-string-is-a-prefix-of-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) | C++ |
@@ -449,7 +450,7 @@
 
 <a id="tag-hash-table"></a>
 
-### Hash Table (12)
+### Hash Table (13)
 
 | Problem | Difficulty |
 |---|---|
@@ -458,6 +459,7 @@
 | [349. Intersection of Two Arrays](./0349-intersection-of-two-arrays/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1679. Max Number of K-Sum Pairs](./1679-max-number-of-k-sum-pairs/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
+| [1796. Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2053. Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2262. Total Appeal of A String](./2262-total-appeal-of-a-string/README.md) | ![Hard](https://img.shields.io/badge/difficulty-Hard-d73a49?style=flat-square) |
 | [2295. Replace Elements in an Array](./2295-replace-elements-in-an-array/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
@@ -731,7 +733,7 @@
 
 <a id="tag-string"></a>
 
-### String (31)
+### String (32)
 
 | Problem | Difficulty |
 |---|---|
@@ -749,6 +751,7 @@
 | [1143. Longest Common Subsequence](./1143-longest-common-subsequence/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1202. Smallest String With Swaps](./1202-smallest-string-with-swaps/README.md) | ![Medium](https://img.shields.io/badge/difficulty-Medium-f0ad4e?style=flat-square) |
 | [1768. Merge Strings Alternately](./1768-merge-strings-alternately/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
+| [1796. Second Largest Digit in a String](./1796-second-largest-digit-in-a-string/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1844. Replace All Digits with Characters](./1844-replace-all-digits-with-characters/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [1961. Check If String Is a Prefix of Array](./1961-check-if-string-is-a-prefix-of-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
 | [2053. Kth Distinct String in an Array](./2053-kth-distinct-string-in-an-array/README.md) | ![Easy](https://img.shields.io/badge/difficulty-Easy-2ea44f?style=flat-square) |
